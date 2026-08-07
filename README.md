@@ -1,6 +1,6 @@
 # Kristu MuNzwiyo
 
-The repository contains all the 300 Kristu MuNzwiyo hymnal lyrics in Shona language also called chiShona or Chishona.
+The repository contains all the 300 Kristu MuNzwiyo hymnal lyrics in Shona language also called chiShona.
 
 Disclosure: The lyrics were prepared on VideoPsalm Church Presentation software (open-source), exported in its native (.vpc) format, and extracted as (.Json) file.
 
